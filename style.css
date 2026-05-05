@@ -1,0 +1,74 @@
+.highlight {
+  background-color: yellow;
+}
+
+h1 {
+  text-align:center;
+  color: darkblue;
+  font-family: "Georgia";
+
+}
+
+h2 {
+  color: darkblue;
+  font-family: "Georgia";
+
+}
+
+body {background-color: #EEFDFF;}
+
+.time {
+
+  text-align: center;
+  font-family: "Georgia";
+}
+
+
+.cover_image {
+
+  display:flex;
+  gap: 16px;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.ingredients {
+
+  text-align: left;
+
+  font-family: "Georgia";
+
+}
+
+.recipe {
+
+  display:flex;
+
+  justify-content: left;
+
+  align-items: left;
+
+  flex-direction: column;
+
+  font-family: "Georgia";
+
+
+
+}
+
+.variations { 
+
+  display:flex;
+
+  justify-content: left;
+
+  align-items: left;
+
+  flex-direction: column;
+
+  font-family: "Georgia";
+
+
+}
